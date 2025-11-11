@@ -1,0 +1,206 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif;
+
+    background-color: #f4f7f6;
+    color: #333;
+
+    margin: 0;
+
+    padding: 20px;
+
+    display: flex;
+
+    gap: 20px;
+
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 1.5em;
+
+    color: #005a9c;
+
+    margin-top: 0;
+
+    border-bottom: 2px solid #e0e0e0;
+
+    padding-bottom: 10px;
+}
+
+#placar {
+    flex: 2;
+
+    background-color: #ffffff;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+#placar-gerenciamento {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+#placar-titulo h1 {
+    text-align: center;
+
+    border-bottom: none;
+
+    color: #2c3e50;
+}
+
+#placar-historico {
+    background-color: #fafafa;
+
+    border: 1px solid #eee;
+
+    padding: 10px 20px;
+    margin-bottom: 20px;
+
+    border-radius: 4px;
+
+    max-height: 250px;
+
+    overflow-y: auto;
+
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.03);
+}
+
+#placar-historico h3 {
+    margin: 0 0 10px 0;
+
+    font-size: 1.1em;
+
+    color: #333;
+
+    border-bottom: 1px solid #ddd;
+
+    padding-bottom: 5px;
+}
+
+#placar-historico p {
+    margin: 5px 0;
+
+    font-size: 0.9em;
+
+    color: #555;
+
+    border-bottom: 1px dashed #efefef;
+
+    padding-bottom: 5px;
+}
+
+#placar-historico p:last-child {
+    border-bottom: none;
+}
+
+#placar-placar {
+    width: 100%;
+
+    border-collapse: collapse;
+    
+    margin-top: 20px;
+}
+
+#placar-placar th,
+#placar-placar td {
+    padding: 12px 15px;
+
+    text-align: left;
+
+    border-bottom: 1px solid #ddd;
+}
+
+#placar-placar th {
+    background-color: #005a9c;
+    color: white;
+
+    font-weight: 600;
+}
+
+#placar-placar td {
+    font-size: 1.1em;
+}
+
+#placar-placar tr:nth-child(even) td {
+    background-color: #f9f9f9;
+}
+
+#placar-gerenciamento-adicionar,
+#placar-gerenciamento-atualizar,
+#placar-gerenciamento-remover {
+    background-color: #ffffff;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+label {
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-weight: 600;
+
+    color: #555;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+
+    padding: 10px;
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+    box-sizing: border-box;
+
+    font-size: 1em;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 4px;
+
+    font-size: 1em;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+
+    margin-right: 5px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#placar-gerenciamento-atualizar button:last-child,
+#placar-gerenciamento-remover button {
+    background-color: #dc3545;
+}
+
+#placar-gerenciamento-atualizar button:last-child:hover,
+#placar-gerenciamento-remover button:hover {
+    background-color: #c82333;
+}

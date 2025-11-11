@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Placa Interativo</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body onload="onLoad()">
+    <div id="placar">
+      <div id="placar-titulo">
+        <h1>Placar Interativo</h1>
+      </div>
+      <div id="placar-historico">
+        <p>Equipe da Amizade marcou +2 - 15:05</p>
+      </div>
+      <table id="placar-placar">
+        <tr>
+          <th>Equipe</th>
+          <th>Pontuação</th>
+        </tr>
+      </table>
+    </div>
+
+    <div id="placar-gerenciamento">
+      <div id="placar-gerenciamento-adicionar">
+        <h1>Adicionar Equipe</h1>
+        <label for="placar-nome-equipe">Nome:</label>
+        <input type="text" id="placar-nome-equipe" /><br />
+        <label for="placar-pontos-equipe">Pontuação:</label>
+        <input type="number" id="placar-pontos-equipe" />
+        <br /><br />
+        <button onclick="adicionarEquipe()">Adicionar</button>
+      </div>
+
+      <div id="placar-gerenciamento-atualizar">
+        <h1>Atualizar Equipe</h1>
+        <label for="placar-selecionar-equipes">Equipe:</label>
+        <select id="placar-selecionar-equipes">
+          <option value="none" disabled selected>Escolha uma equipe</option>
+        </select>
+        <br />
+        <label for="placar-pontos-equipe-atualizar">Pontuação:</label>
+        <input type="number" id="placar-pontos-equipe-atualizar" />
+        <br /><br />
+        <button onclick="atualizarEquipe('add')">Adicionar</button>
+        <button onclick="atualizarEquipe('rem')">Remover</button>
+      </div>
+
+      <div id="placar-gerenciamento-remover">
+        <h1>Remover Equipe</h1>
+        <label for="placar-selecionar-equipes-remover">Equipe:</label>
+        <select id="placar-selecionar-equipes-remover">
+          <option value="none" disabled selected>Escolha uma equipe</option>
+        </select>
+        <br />
+        <button onclick="removerEquipe()">Remover</button>
+      </div>
+    </div>
+  </body>
+</html>
